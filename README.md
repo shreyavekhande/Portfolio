@@ -2,7 +2,7 @@
 
 Personal portfolio website of **Shreya Vekhande**, Aspiring AI/ML Engineer.
 
-**Live site:** portfolio-ten-self-offf2k8hyb.vercel.app
+**Live site:** https://portfolio-ten-self-offf2k8hyb.vercel.app
 
 ## Features
 
